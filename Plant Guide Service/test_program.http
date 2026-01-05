@@ -1,0 +1,38 @@
+### Test 1 – Valid plant
+POST http://localhost:3002/plant-link
+Content-Type: application/json
+
+{
+  "plant": "Sunflower"
+}
+
+### Test 2 – Another valid plant with spaces
+POST http://localhost:3002/plant-link
+Content-Type: application/json
+
+{
+  "plant": "Japanese Maple"
+}
+
+### Test 3 – Unknown plant
+POST http://localhost:3002/plant-link
+Content-Type: application/json
+
+{
+  "plant": "Flargleblomp"
+}
+
+### Test 4 – Missing plant field
+POST http://localhost:3002/plant-link
+Content-Type: application/json
+
+{
+}
+
+### Test 5 – Invalid data type
+POST http://localhost:3002/plant-link
+Content-Type: application/json
+
+{
+  "plant": 12345
+}

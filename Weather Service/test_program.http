@@ -1,0 +1,38 @@
+### Test 1 – Valid city: Corvallis
+POST http://localhost:3003/forecast
+Content-Type: application/json
+
+{
+  "city": "Corvallis, OR"
+}
+
+### Test 2 – Valid city: Portland
+POST http://localhost:3003/forecast
+Content-Type: application/json
+
+{
+  "city": "Portland, OR"
+}
+
+### Test 3 – Valid city: Seattle
+POST http://localhost:3003/forecast
+Content-Type: application/json
+
+{
+  "city": "Seattle, WA"
+}
+
+### Test 4 – Invalid city
+POST http://localhost:3003/forecast
+Content-Type: application/json
+
+{
+  "city": "Atlantis, XX"
+}
+
+### Test 5 – Missing city
+POST http://localhost:3003/forecast
+Content-Type: application/json
+
+{
+}

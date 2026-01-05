@@ -1,0 +1,33 @@
+### Test 1 – Successful catalog export
+POST http://localhost:3001/export
+Content-Type: application/json
+
+{
+  "catalog": [
+    { "name": "Rose", "id": "1" },
+    { "name": "Mint", "id": "2" },
+    { "name": "Sunflower", "id": "3" }
+  ]
+}
+
+### Test 2 – Sending empty catalog
+POST http://localhost:3001/export
+Content-Type: application/json
+
+{
+  "catalog": []
+}
+
+### Test 3 – Missing catalog field
+POST http://localhost:3001/export
+Content-Type: application/json
+
+{
+  "data": "wrong format"
+}
+
+### Test 4 – Invalid JSON (should return error)
+POST http://localhost:3001/export
+Content-Type: application/json
+
+{ INVALID JSON HERE }
